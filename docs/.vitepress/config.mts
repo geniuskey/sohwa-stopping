@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const site = 'https://geniuskey.github.io/sohwa-stopping/'
+const site = 'https://pages.euiyun.com/sohwa-stopping/'
 const title = '소화초 통학 안전 대응'
 const description =
   '광교 A17블록 공공주택 공사 착공 전에 소화초등학교 승하차공간·통학로·공사소음 안전대책을 문서로 확정하기 위한 학부모 실행 자료집.'

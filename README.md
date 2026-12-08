@@ -2,7 +2,7 @@
 
 광교 소화초등학교 인근 A17블록 공공주택 공사에 따른 통학 차량 정차공간 상실, 통학로 안전, 공사소음 문제에 대응하기 위한 학부모 자료집입니다.
 
-공개 사이트: <https://geniuskey.github.io/sohwa-stopping/>
+공개 사이트: <https://pages.euiyun.com/sohwa-stopping/>
 
 ## 구조
 
